@@ -1,0 +1,145 @@
+﻿<!doctype html>
+<html>
+  <head>
+    <meta charset="utf8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    
+    <title>Aser's Portfolio</title>
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Schibsted+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
+    
+
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <div class="wrap">
+      <header class="nav">
+        <a class="brand" href="#top">Aser<span>.</span></a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#work">Work</a>
+          <a class="hide-sm" href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <button
+            class="toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch light or dark theme"
+          >
+            theme
+          </button>
+        </nav>
+      </header>
+
+      <main id="top">
+        <div class="hero">
+          <p class="eyebrow rise">
+            Full-stack developer · AI agents · Smart contracts
+          </p>
+          <h1 class="rise d1">
+            I'm Aser chala. I build <em>apps</em> and AI agents.
+          </h1>
+          <p class="lede rise d2">
+            Software Engineerer. I work on backend systems, web and mobile apps,
+            and agents that use tools to get real work done.
+          </p>
+          <div class="cta rise d3">
+            <a class="btn" href="#work">See my projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+          <div class="hint rise d4">
+            Move your mouse · wait, he turns around to say hi
+          </div>
+        </div>
+
+        <section id="work">
+          <h2>Selected work</h2>
+          <p class="sub">
+            Things I've built for clients, my internship, and my own learning.
+          </p>
+          <div class="grid" id="projects"></div>
+        </section>
+
+        <section id="about">
+          <div class="about">
+            <div>
+              <h2>About</h2>
+              <p>
+                I finished a Bachelor's degree in Software Engineering and now
+                split my time between full-stack web work and AI agent projects.
+                I like backends that are simple to reason about and interfaces
+                that stay out of the way.
+              </p>
+              <p>
+                I've done internship work for EvaSUE Ethiopia, building ID and
+                staff data systems. Outside code, I organize community outreach
+                and volunteer home-visit programs with a Fellowship
+                organization.
+              </p>
+              <p>
+                I speak more than one language, and some of my projects work in
+                English.
+              </p>
+            </div>
+            <div class="panel skills" id="skills"></div>
+          </div>
+        </section>
+
+        <section id="contact">
+          <h2>Let's work together</h2>
+          <p class="sub">
+            Open to internships, junior roles and freelance projects.
+          </p>
+          <form class="contact-form" id="contactForm">
+            <label>
+              <span>Your name</span>
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </label>
+            <label>
+              <span>Your email</span>
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </label>
+            <label class="contact-message">
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send email</button>
+          </form>
+          <div class="contact-links" id="contactLinks"></div>
+        </section>
+      </main>
+
+      <footer>
+        <span>© <span id="year"></span> Ras_394</span>
+      </footer>
+    </div>
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+    <script src="3d.js"></script>
+  </body>
+</html>
+
